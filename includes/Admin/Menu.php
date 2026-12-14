@@ -40,12 +40,37 @@ class Menu extends Component {
 	public function register(): void {
 		add_action( 'admin_menu', array( $this, 'admin_menu' ) );
 		add_action( 'wc_category_showcase_settings_export-import', array( $this, 'export_import_tab_render' ) );
+		add_filter( 'submenu_file', array( $this, 'submenu_highlight' ) );
 
 		// Pro replaces this template entirely. Only register when Pro is not loaded,
 		// so the page renders exactly once regardless of plugin load order.
 		if ( ! wc_category_showcase()->is_pro_active() ) {
 			add_action( 'wc_category_showcase_list-table', array( $this, 'showcase_list_render' ) );
 		}
+	}
+
+	/**
+	 * Highlight the "Add New Showcase" submenu item on the add/edit screens.
+	 *
+	 * The "Add New Showcase" submenu redirects to the parent page with the
+	 * "add"/"edit" query args, so WordPress highlights "All Showcases" because
+	 * the URL's page slug matches it. This filter fixes the highlight.
+	 *
+	 * @since 2.4.2
+	 * @param string|null $submenu_file The submenu file slug. Null when core has not set it.
+	 * @return string|null
+	 */
+	public function submenu_highlight( $submenu_file ) {
+		$screen = get_current_screen();
+
+		if ( $screen
+			&& 'toplevel_page_wc-category-showcase' === $screen->id
+			&& ( isset( $_GET['add'] ) || isset( $_GET['edit'] ) ) // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only highlight fix.
+		) {
+			return 'wccs_add_new_showcase';
+		}
+
+		return $submenu_file;
 	}
 
 	/**
