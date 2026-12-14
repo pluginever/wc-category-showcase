@@ -119,6 +119,12 @@ class Plugin extends B8\App {
 	 * @return bool True when the Pro add-on is active.
 	 */
 	public function is_pro_active(): bool {
+		// Pro defines its main class as soon as it loads — the most reliable signal,
+		// independent of plugin load order or folder name.
+		if ( class_exists( 'PluginEver\CategoryShowcasePro\Plugin' ) ) {
+			return true;
+		}
+
 		return $this->has( 'pro_basename' ) && $this->plugin_active( $this->pro_basename );
 	}
 

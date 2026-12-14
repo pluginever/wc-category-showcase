@@ -40,7 +40,12 @@ class Menu extends Component {
 	public function register(): void {
 		add_action( 'admin_menu', array( $this, 'admin_menu' ) );
 		add_action( 'wc_category_showcase_settings_export-import', array( $this, 'export_import_tab_render' ) );
-		add_action( 'wc_category_showcase_list-table', array( $this, 'showcase_list_render' ) );
+
+		// Pro replaces this template entirely. Only register when Pro is not loaded,
+		// so the page renders exactly once regardless of plugin load order.
+		if ( ! wc_category_showcase()->is_pro_active() ) {
+			add_action( 'wc_category_showcase_list-table', array( $this, 'showcase_list_render' ) );
+		}
 	}
 
 	/**
