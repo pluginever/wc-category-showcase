@@ -1,8 +1,8 @@
 === Product Category Showcase for WooCommerce ===
 Contributors: pluginever
 Tags: woocommerce, woocommerce Category, woocommerce Category Slider, WooCommerce Category Showcase, Slider
-Tested up to: 7.1
-Stable tag: 2.4.1
+Tested up to: 7.2
+Stable tag: 2.4.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -144,6 +144,11 @@ You can upgrade to the Pro version by visiting our [Pro Plugin Page](https://plu
 4. Example showcase
 
 == Changelog ==
+= 2.4.2 (14th December 2026) =
+* Fix: Admin sidebar layout and submenu highlight issues resolved.
+* Fix: Resolved admin page double rendering issue when the Pro version is active.
+* Compatibility: Checked compatibility with the latest version of WordPress & WooCommerce.
+
 = 2.4.1 (24th August 2026) =
 * Fix: Minor maintenance and internal improvements.
 * Compatibility: Checked compatibility with the latest version of WordPress & WooCommerce.
