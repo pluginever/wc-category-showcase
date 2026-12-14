@@ -2,42 +2,42 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-14T08:14:26+00:00\n"
 "Project-Id-Version: Category Showcase 2.4.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wc-category-showcase\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-08-24T11:40:58+00:00\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: wc-category-showcase\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: wc-category-showcase.php
+#: wc-category-showcase.php:3
 #: templates/admin/list-category-showcase.php:19
 #: templates/admin/showcase/showcase-settings.php:589
 msgid "Category Showcase"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: wc-category-showcase.php
+#: wc-category-showcase.php:4
 msgid "https://pluginever.com/plugins/woocommerce-category-showcase-pro/"
 msgstr ""
 
 #. Description of the plugin
-#: wc-category-showcase.php
+#: wc-category-showcase.php:5
 msgid "WooCommerce extension to showcase categories in various styles and layouts like sliders, blocks, and grids."
 msgstr ""
 
 #. Author of the plugin
-#: wc-category-showcase.php
+#: wc-category-showcase.php:9
 msgid "PluginEver"
 msgstr ""
 
 #. Author URI of the plugin
-#: wc-category-showcase.php
+#: wc-category-showcase.php:10
 msgid "https://pluginever.com"
 msgstr ""
 
@@ -136,21 +136,21 @@ msgstr ""
 msgid "Copy"
 msgstr ""
 
-#: includes/Admin/Menu.php:54
+#: includes/Admin/Menu.php:84
 msgid "WC Showcase"
 msgstr ""
 
-#: includes/Admin/Menu.php:55
+#: includes/Admin/Menu.php:85
 msgid "WC Showcases"
 msgstr ""
 
-#: includes/Admin/Menu.php:65
-#: includes/Admin/Menu.php:66
+#: includes/Admin/Menu.php:95
+#: includes/Admin/Menu.php:96
 msgid "All Showcases"
 msgstr ""
 
-#: includes/Admin/Menu.php:86
-#: includes/Admin/Menu.php:87
+#: includes/Admin/Menu.php:116
+#: includes/Admin/Menu.php:117
 #: templates/admin/add-category-showcase.php:233
 msgid "Documentation"
 msgstr ""

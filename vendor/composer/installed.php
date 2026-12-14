@@ -3,7 +3,7 @@
         'name' => 'pluginever/wc-category-showcase',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => '71b3198c9720e80766b40ff957847d86ee6f966e',
+        'reference' => '89f4c12ef24e3d3fb7f1b8875d5d0000572c1b7d',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,8 +11,8 @@
     ),
     'versions' => array(
         'byteever/plugin' => array(
-            'pretty_version' => 'dev-trunk',
-            'version' => 'dev-trunk',
+            'pretty_version' => '1.0.0',
+            'version' => '1.0.0.0',
             'reference' => '10a12c5d685f04a28132defc863e7493e0085308',
             'type' => 'library',
             'install_path' => __DIR__ . '/../byteever/plugin',
@@ -22,7 +22,7 @@
         'pluginever/wc-category-showcase' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => '71b3198c9720e80766b40ff957847d86ee6f966e',
+            'reference' => '89f4c12ef24e3d3fb7f1b8875d5d0000572c1b7d',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

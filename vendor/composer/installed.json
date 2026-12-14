@@ -2,8 +2,8 @@
     "packages": [
         {
             "name": "byteever/plugin",
-            "version": "dev-trunk",
-            "version_normalized": "dev-trunk",
+            "version": "1.0.0",
+            "version_normalized": "1.0.0.0",
             "source": {
                 "type": "git",
                 "url": "git@github.com:byteever/plugin.git",
