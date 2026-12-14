@@ -3,7 +3,7 @@
         'name' => 'pluginever/wc-category-showcase',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => '89f4c12ef24e3d3fb7f1b8875d5d0000572c1b7d',
+        'reference' => '50b3895b4944c82f6f5b18f628fa14d504a6bea5',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -22,7 +22,7 @@
         'pluginever/wc-category-showcase' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => '89f4c12ef24e3d3fb7f1b8875d5d0000572c1b7d',
+            'reference' => '50b3895b4944c82f6f5b18f628fa14d504a6bea5',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
